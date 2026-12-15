@@ -1,0 +1,4 @@
+{
+  "voices": ["heart", "bella", "adam"],
+  "speeds": [75, 100, 125, 150]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "sovra-say-plugin",
+  "version": "1.0.0",
+  "description": "Paste text and hear it aloud in Sovra. Choose a voice and reading speed."
+}

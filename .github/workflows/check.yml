@@ -1,0 +1,25 @@
+name: Check plugin
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: plugin
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Sovra-AI/SovraHarness
+          ref: main
+          path: harness
+          persist-credentials: false
+      - name: Check Sovra package
+        working-directory: harness
+        run: cargo run --locked -p sovra-skills --example check_repository -- ../plugin Sovra-AI/sovra-say-plugin
