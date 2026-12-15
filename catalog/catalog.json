@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "plugins": [
+    {
+      "id": "io.github.sovra-ai.sovra-say-plugin",
+      "title": "Say",
+      "description": "Paste text and hear it aloud in Sovra. Choose a voice and reading speed.",
+      "version": "1.0.0",
+      "api_version": 1,
+      "package_url": "https://raw.githubusercontent.com/Sovra-AI/sovra-say-plugin/main/catalog/say-1.0.0.json",
+      "sha256": "fe8f09492d85a5a7d6ceadd316a05d700ed1f2781958bf610a7e261972a14d0d"
+    }
+  ]
+}

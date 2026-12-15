@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "io.github.sovra-ai.sovra-say-plugin",
+  "title": "Say",
+  "description": "Paste text and hear it aloud in Sovra. Choose a voice and reading speed.",
+  "version": "1.0.0",
+  "api_version": 1,
+  "skills": [
+    {
+      "name": "say",
+      "title": "Read pasted text aloud",
+      "description": "Read text you paste aloud through this computer's speakers.",
+      "instructions": "Paste the words after /say and send.",
+      "example": "Dinner will be ready at seven."
+    },
+    {
+      "name": "say-settings",
+      "title": "Change the reading voice and speed",
+      "description": "Choose the voice and speed for reading aloud.",
+      "instructions": "Open this skill or type /say-settings to change how Sovra reads."
+    }
+  ]
+}
