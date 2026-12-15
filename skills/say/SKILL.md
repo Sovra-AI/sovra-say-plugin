@@ -7,5 +7,5 @@ metadata:
 ---
 
 In Sovra, choose **Try in chat**, paste the words after `/say`, and send.
-Sovra reads the text directly through Voice. On first use, choose **Download Voice**
-to set up local playback. Use the reading controls to pause, resume or stop.
+Sovra reads the text directly through Voice. The first reading sets up local
+playback automatically if needed. Use the reading controls to pause, resume or stop.

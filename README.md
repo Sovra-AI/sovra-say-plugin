@@ -20,8 +20,8 @@ under **From a catalog** and choose **Install**. Say turns on automatically.
 Say requires a Sovra desktop build with native Say support. Older builds
 can show the plugin as **On** while lacking the `/say` shortcut. Once the
 app supports Say, it recognizes an already enabled GitHub installation. On first use,
-choose **Download Voice** if prompted. Sovra installs Voice and reads the
-pending text when setup finishes. Setup downloads about 370 MB and needs
+Sovra installs Voice if needed and reads the pending text when setup finishes.
+You can cancel the download or retry it from the reading panel. Setup downloads about 370 MB and needs
 1.5 GB of free disk space. An existing Voice installation is reused.
 
 Use **Pause**, **Resume** or **Stop** in the reading panel. Later readings can
